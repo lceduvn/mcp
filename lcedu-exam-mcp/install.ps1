@@ -1,4 +1,4 @@
-﻿<#
+<#
   LC Edu Exam MCP — One-Line Windows Installer (PowerShell)
   Usage:
     irm https://raw.githubusercontent.com/lceduvn/mcp/main/lcedu-exam-mcp/install.ps1 | iex
