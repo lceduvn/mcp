@@ -49,7 +49,7 @@ Write-Host ''
 Write-Host '[HOAN TAT] Da cai dat LC Edu Exam MCP!' -ForegroundColor Green
 Write-Host "Duong dan: $ServerPath"
 Write-Host ''
-Write-Host 'Dan cau hinh sau vao MCP client va thay LC-Exam.<MA_CUA_BAN> bang PAT tu https://lceduvn.web.app/teacher/exam/tokens:' -ForegroundColor Cyan
+Write-Host 'Dan cau hinh sau vao MCP client va thay LC-Exam.<MA_CUA_BAN> bang PAT tu https://lceduvn.web.app/mcp:' -ForegroundColor Cyan
 Write-Host @"
 {
   "mcpServers": {

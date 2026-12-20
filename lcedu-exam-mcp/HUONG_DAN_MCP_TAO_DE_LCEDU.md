@@ -75,9 +75,7 @@ Agent **luôn** tuân thủ đúng 5 bước sau để tránh tạo đề lỗi 
    - Gọi `lcedu_preview_student_view` để xác nhận đáp án/rubric đã được ẩn sạch phía học sinh.
    - Chỉ gọi `lcedu_publish_exam` khi giáo viên/người dùng xác nhận muốn đưa đề lên công khai.
 
-> Sau khi tạo hoặc sửa, gửi lại cho người dùng liên kết trình soạn thảo đầy đủ:
-> - Chính thức: `https://lceduvn.web.app/teacher/exam/<examId_viet_thuong>`
-> - Thử nghiệm: `https://lcedu-vn.web.app/teacher/exam/<examId_viet_thuong>`
+> Sau khi tạo hoặc sửa, gửi lại cho người dùng liên kết trình soạn thảo đầy đủ: `https://lceduvn.web.app/teacher/exam/<examId_viet_thuong>`
 
 ---
 
